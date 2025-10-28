@@ -37,6 +37,7 @@ export default function Home() {
   // MODIFIED: This function now links directly to the PDF file 
   // saved in the 'public' directory.
   const downloadResume = () => {
+    window.open("/Adhya_S_Bhat_resume.pdf", "_blank")
     // 1. Create a temporary anchor element
     const element = document.createElement("a")
 
