@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   description:
     "Professional portfolio of Adhya S Bhat, a frontend developer specializing in React, Angular, and Node.js",
   generator: "v0.app",
+  // icons:{
+  //   icon:"/Logo.png?v=1"
+  // } 
 }
 
 export default function RootLayout({
@@ -21,6 +24,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+       <link rel="icon" type="image/png" href="/Logo.png?v=1" />
+      </head>
       <body className={`font-sans antialiased`}>
         {children}
         <Analytics />

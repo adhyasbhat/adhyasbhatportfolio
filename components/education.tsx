@@ -79,22 +79,11 @@ export default function Education() {
                 </div>
               </div>
               <ul className="space-y-3">
-                <li className="flex gap-2 text-foreground/70">
+                 <li className="flex gap-2 text-foreground/70">
                   <span className="text-blue-600 font-bold">✓</span>
-                  <span>40% performance improvement through code optimization</span>
+                  <span>Received a Certificate of Appreciation for contributions to the Asphalt project at LivNSense GreenOps Pvt. Ltd.</span>
                 </li>
-                <li className="flex gap-2 text-foreground/70">
-                  <span className="text-blue-600 font-bold">✓</span>
-                  <span>Led development of multiple full-stack applications</span>
-                </li>
-                <li className="flex gap-2 text-foreground/70">
-                  <span className="text-blue-600 font-bold">✓</span>
-                  <span>Implemented secure authentication systems</span>
-                </li>
-                <li className="flex gap-2 text-foreground/70">
-                  <span className="text-blue-600 font-bold">✓</span>
-                  <span>Collaborated with cross-functional teams in Agile environment</span>
-                </li>
+                
               </ul>
             </div>
           </div>
